@@ -1,4 +1,4 @@
-﻿
+
 package com.pricewise.backend.entity;
 
 import jakarta.persistence.*;
