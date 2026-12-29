@@ -1,0 +1,49 @@
+# Node.js
+node_modules/
+frontend/dist/
+npm-debug.log*
+
+# Java / Maven
+target/
+backend/**/target/
+*.class
+*.log
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+application-local.properties
+application-prod.properties
+
+# IDE files
+.idea/
+.vscode/
+.settings/
+.project
+.classpath
+.sts4-cache/
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Build and temporary files
+*.tmp
+*.bak
+# Local backend configuration containing credentials
+backend/backend/src/main/resources/application.properties
+# Eclipse workspace metadata
+.metadata/
+**/.metadata/
+
+# IDE generated files
+.settings/
+.project
+.classpath
